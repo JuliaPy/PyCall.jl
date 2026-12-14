@@ -186,6 +186,10 @@ function __init__()
 
         Py_SetPythonHome(libpy_handle, pyversion, pyhome)
         Py_SetProgramName(libpy_handle, pyversion, current_python())
+        # Python's `ssl` can bind to Julia's libssl, whose compiled-in certificate paths do
+        # not exist outside its build environment, so give Python a usable set of CA
+        # certificates (https://github.com/JuliaPy/PythonCall.jl/issues/651)
+        get!(ENV, "SSL_CERT_FILE", NetworkOptions.ca_roots_path())
         ccall((@pysym :Py_InitializeEx), Cvoid, (Cint,), 0)
     end
 
