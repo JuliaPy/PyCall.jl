@@ -30,6 +30,7 @@ end
 
 import Conda
 import MacroTools   # because of issue #270
+import NetworkOptions
 import Base.Iterators: filter
 
 #########################################################################
