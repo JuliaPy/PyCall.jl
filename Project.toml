@@ -17,7 +17,7 @@ Conda = "1.9"
 MacroTools = "0.4, 0.5"
 VersionParsing = "1.0"
 
-julia = "1.4"
+julia = "1.6"
 Dates = "<0.0.1, 1"
 Libdl = "<0.0.1, 1"
 LinearAlgebra = "<0.0.1, 1"

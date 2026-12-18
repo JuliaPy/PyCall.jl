@@ -22,6 +22,8 @@ jobs:
           - Test Julia 1.0 Python 3.x macos-latest x64
           - Test Julia 1.0 Python 3.x ubuntu-latest x64
           - Test Julia 1.0 Python 3.x windows-latest x64
+          - Test Julia 1.4 Python 3.x ubuntu-latest x64
+          - Test Julia 1.5 Python 3.x ubuntu-latest x64
           - Test Julia nightly Python 3.x macos-latest x64
       fail-fast: false
     name: ${{ matrix.name }}
